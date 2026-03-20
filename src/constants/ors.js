@@ -13,7 +13,6 @@ export const ACTIVITY_PROFILES = {
   },
 };
 
-// Estimated pace in minutes per meter for time estimates
 export const PACE_MIN_PER_METER = {
   running: 0.005,   // ~8 min/km
   cycling: 0.002,   // ~2 min/km
@@ -22,7 +21,27 @@ export const PACE_MIN_PER_METER = {
 export const PREFERENCE_WEIGHTS = {
   shade: { green: 0.8 },
   traffic: { quiet: 0.5, avoid_features: ['highways'] },
-  fewerTurns: { quiet: 0.25 },
-  fewerStoplights: { quiet: 0.25 },
-  mountainous: { extraPoints: 2 }, // adds to base round_trip.points
+fewerStoplights: { quiet: 0.25 },
+  mountainous: { extraPoints: 2 },
 };
+
+export const ROUTE_TYPES = ['loop', 'lollipop', 'outAndBack'];
+
+export const ROUTE_TYPE_LABELS = {
+  loop: 'Loop',
+  lollipop: 'Lollipop',
+  outAndBack: 'Out & Back',
+};
+
+export const TOLERANCE_OPTIONS = [
+  { label: '±¼', value: 0.25 },
+  { label: '±½', value: 0.5 },
+  { label: '±¾', value: 0.75 },
+  { label: '±1',  value: 1 },
+];
+
+// Distribute 5 candidate slots across the selected route types (round-robin)
+export function distributeTypes(selectedTypes) {
+  if (selectedTypes.length === 0) return [];
+  return Array.from({ length: 5 }, (_, i) => selectedTypes[i % selectedTypes.length]);
+}

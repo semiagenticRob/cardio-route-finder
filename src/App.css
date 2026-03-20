@@ -506,6 +506,99 @@ html, body, #root {
   margin-bottom: 2px;
 }
 
+/* ── Route type selector ── */
+.route-type-selector {}
+
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #333;
+  cursor: pointer;
+}
+
+.checkbox-item input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  accent-color: #457b9d;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* ── Tolerance ── */
+.tolerance-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.tolerance-label {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #888;
+  white-space: nowrap;
+}
+
+.tolerance-options {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.tolerance-btn {
+  padding: 4px 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fafafa;
+  font-size: 11px;
+  font-weight: 500;
+  color: #666;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+  white-space: nowrap;
+}
+
+.tolerance-btn.active {
+  background: #457b9d;
+  color: #fff;
+  border-color: #457b9d;
+}
+
+.tolerance-btn:hover:not(.active) { background: #f0f5fa; }
+
+/* ── Route card extras ── */
+.card-type {
+  font-size: 11px;
+  color: #888;
+  font-style: italic;
+}
+
+.card-turns {
+  font-size: 11px;
+  color: #457b9d;
+  font-weight: 600;
+}
+
+.out-of-tolerance {
+  border-style: dashed;
+}
+
+.tolerance-warning {
+  margin-left: 4px;
+  font-size: 11px;
+  color: #d97706;
+}
+
 /* ── Start marker ── */
 .start-marker { cursor: grab; }
 .start-marker:active { cursor: grabbing; }

@@ -3,8 +3,7 @@ import { useRouteMapper } from '../../context/RouteMapperContext.jsx';
 const PREFS = [
   { key: 'shade', label: 'Shade & greenery', icon: '🌿' },
   { key: 'traffic', label: 'Avoid traffic', icon: '🚗' },
-  { key: 'fewerTurns', label: 'Fewer turns', icon: '↗️' },
-  { key: 'fewerStoplights', label: 'Fewer stoplights', icon: '🚦' },
+{ key: 'fewerStoplights', label: 'Fewer stoplights', icon: '🚦' },
   { key: 'trail', label: 'Trail surface', icon: '🥾' },
   { key: 'mountainous', label: 'Mountainous terrain', icon: '⛰️' },
 ];

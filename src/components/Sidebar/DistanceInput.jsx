@@ -1,7 +1,8 @@
 import { useRouteMapper } from '../../context/RouteMapperContext.jsx';
+import { TOLERANCE_OPTIONS } from '../../constants/ors.js';
 
 export function DistanceInput() {
-  const { distance, setDistance, unit, setUnit } = useRouteMapper();
+  const { distance, setDistance, unit, setUnit, tolerance, setTolerance } = useRouteMapper();
 
   return (
     <div className="distance-input">
@@ -29,6 +30,21 @@ export function DistanceInput() {
           >
             km
           </button>
+        </div>
+      </div>
+
+      <div className="tolerance-row">
+        <span className="tolerance-label">Tolerance</span>
+        <div className="tolerance-options">
+          {TOLERANCE_OPTIONS.map((opt) => (
+            <button
+              key={opt.value}
+              className={`tolerance-btn ${tolerance === opt.value ? 'active' : ''}`}
+              onClick={() => setTolerance(opt.value)}
+            >
+              {opt.label} {unit}
+            </button>
+          ))}
         </div>
       </div>
     </div>

@@ -2,6 +2,7 @@ import { useRouteMapper } from '../../context/RouteMapperContext.jsx';
 import { AddressSearch } from './AddressSearch.jsx';
 import { DistanceInput } from './DistanceInput.jsx';
 import { ActivitySelector } from './ActivitySelector.jsx';
+import { RouteTypeSelector } from './RouteTypeSelector.jsx';
 import { PreferenceToggles } from './PreferenceToggles.jsx';
 import { GenerateButton } from './GenerateButton.jsx';
 
@@ -12,7 +13,7 @@ export function Sidebar({ onAddressSelect }) {
     <aside className="sidebar">
       <div className="sidebar-header">
         <h1 className="app-title">Cardio Route Finder</h1>
-        <p className="app-subtitle">Plan your perfect loop</p>
+        <p className="app-subtitle">Plan your perfect route</p>
       </div>
 
       <div className="sidebar-content">
@@ -50,6 +51,7 @@ export function Sidebar({ onAddressSelect }) {
         </div>
 
         <DistanceInput />
+        <RouteTypeSelector />
         <ActivitySelector />
         <PreferenceToggles />
         <GenerateButton />
